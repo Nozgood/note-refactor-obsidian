@@ -47,3 +47,17 @@ targets the old Obsidian ~v0.9.10 API, TypeScript 4.3, Rollup 2, ES5 CJS output.
 - `manifest.json` `css` points at `style.css` but the actual stylesheet is `styles.css`.
 - Instructions in `CONTRIBUTING.md` apply: PRs must build and pass tests; the maintainer
   bumps the version — `release.yml` auto-publishes on a tag push (`x.y.z`, no `v` prefix).
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live as GitHub issues, operated via the `gh` CLI (`gh issue create`, `gh issue view`, …). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Five canonical triage labels, each label string equal to its role name: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout: root `CONTEXT.md` plus `docs/adr/` for decisions. See `docs/agents/domain.md`.
